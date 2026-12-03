@@ -3,8 +3,8 @@ cask "calendar-shouter" do
 	desc "Intrusive, non-overlookable alerts for your scheduled events"
 	homepage "https://github.com/balthild/CalendarShouter"
 
-	version "0.2.0"
-	sha256 "884213ee427e4aa0b410d7e7d2483cdb1029ef631a46d96008f8b6bea892afd9"
+	version "0.2.1"
+	sha256 "9f55cc8c025e31f73e7086d3c293b1379eddb3ab3356f4b8b42fe6de0e9f590a"
 	url "https://github.com/balthild/CalendarShouter/releases/download/v#{version}/CalendarShouter-v#{version}.dmg"
 
 	depends_on arch: :arm64
