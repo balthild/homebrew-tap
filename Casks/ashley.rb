@@ -3,8 +3,8 @@ cask "ashley" do
 	desc "My beloved bluey assistant"
 	homepage "https://github.com/balthild/ashley"
 
-	version "0.4.1"
-	sha256 "740002f4ef29d0ba57dfeea639029ade71fe88d73ee34a9b0eab611c7a724394"
+	version "0.4.3"
+	sha256 "ebc972842a9bbcaf103af239e90ba4d5cc352cf4477f2461e3abf2a413b3f121"
 	url "https://github.com/balthild/ashley/releases/download/v#{version}/Ashley-v#{version}.dmg"
 
 	depends_on arch: :arm64
